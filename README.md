@@ -1,19 +1,12 @@
-# VoleyNutri CL (PWA + GitHub)
+# VoleyNutri CL (PWA + GitHub Pages + Voley Lab Pro)
 
-Aplicación web progresiva (PWA) individual de nutrición deportiva enfocada en voleibol, alimentos y preparaciones chilenas, y sincronización de carga diaria.
+Aplicación web progresiva (PWA) de nutrición deportiva orientada a jugadores de vóley en Chile, conectada con **Voley Lab Pro** mediante importación de perfil/telemetría o sincronización automática y ajuste dinámico de dieta y ejercicio hacia el **100%**.
 
-## Requisitos de PWA incluidos
-- **Web App Manifest (`manifest.json`):** Nombre, íconos, modo `standalone`, color de tema y `start_url`.
-- **Service Worker (`sw.js`):** Cacheo de recursos estáticos para apertura rápida y respaldo offline.
-- **Metaetiquetas móviles y de instalación (`index.html`):** Soporte para `beforeinstallprompt` y acceso directo desde pantalla de inicio en Android e iOS.
-- **HTTPS en producción:** GitHub Pages, Vercel o Netlify sirven la app sobre HTTPS automáticamente, requisito obligatorio para que el Service Worker y la instalación PWA funcionen en navegadores modernos.
+## Despliegue nativo en GitHub
+1. Sube el contenido de este ZIP a la rama `main` de tu repositorio (`fcarvajalri-lgtm/voleynutri`).
+2. En GitHub, ve a **Settings → Pages → Build and deployment → Source** y selecciona **GitHub Actions**.
+3. Cada `push` a `main` ejecutará `.github/workflows/deploy.yml` y publicará en GitHub Pages.
 
-## Subir a GitHub
-```bash
-git init
-git add .
-git commit -m "feat: VoleyNutri CL PWA ready for GitHub"
-git branch -M main
-git remote add origin https://github.com/<TU_USUARIO>/voleynutri-cl.git
-git push -u origin main
-```
+## Nota de seguridad y salud
+- No guardes claves secretas de producción directamente en archivos públicos.
+- Las alertas tipo IOC REDs o derivación a medicina deportiva requieren revisión profesional.
